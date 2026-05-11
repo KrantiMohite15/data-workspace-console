@@ -1,0 +1,93 @@
+# Ignore data folder
+data/
+
+# Ignore logs folder
+logs/
+
+# Ignore config file
+config.json
+
+# Ignore environment/secret files
+.env
+.env.*
+*.env
+
+# Ignore virtual environment
+.venv/
+
+# Ignore pychache files
+__pycache__/
+
+# Ignore projects
+projects/
+
+# Ignore test files
+run_tests_nlp.py
+nlp_table_selector_examples.py
+run_tests.py
+testing.py
+
+# vscode
+.vscode/
+
+# ignore compilation folders
+*.build/
+*.dist/
+
+# ignore local database files and metadata
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+*.db-wal
+*.sqlite-wal
+*.db-shm
+*.sqlite-shm
+
+# ignore compiled files
+*.cmd
+*.exe
+*.dll
+
+# graphs
+graph/
+
+# ignore model files
+models/
+
+# ignore dist
+dist/
+build/
+
+.pytest_cache/
+.ruff_cache/
+
+# Python artifacts and caches
+*.py[cod]
+*$py.class
+.mypy_cache/
+.tox/
+.nox/
+.hypothesis/
+
+# Coverage outputs
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging metadata
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Plan
+plan-*.prompt.md
+
+reports/
+
+# launcher artifacts
+python/
+venv/
+.req_hash
+runtime.tar.gz

@@ -1,0 +1,6 @@
+{
+  "table_selection_method": "manual",
+  "show_sql_in_responses": true,
+  "show_sql_in_analyst_mode": true,
+  "default_api": "openai"
+}
